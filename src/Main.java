@@ -30,4 +30,5 @@ public class Main {
     // two.Three : 음양더하기
     // two.Four : 핸드폰 번호 가리기
     // tow.Five : 없는 숫자 더하기
+    // two.Six : 제일 작은 수 제거하기
 }
